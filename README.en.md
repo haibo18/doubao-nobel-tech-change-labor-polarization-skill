@@ -16,7 +16,7 @@ Within a task-based model of production, characterize how a technology shock cha
 
 ## Expected Contribution
 
-If these mechanisms are clarified further, they can provide task-level evidence for education and training, re-employment, social protection, and industrial and regional policy. They also help interpret how robots and generative AI affect job structure, income distribution and the分化 of labor demand.
+If these mechanisms are clarified further, they can provide task-level evidence for education and training, re-employment, social protection, and industrial and regional policy. They also help interpret how robots and generative AI affect job structure, income distribution and the polarization of labor demand.
 
 ## Limits and Risks
 
@@ -34,7 +34,7 @@ If these mechanisms are clarified further, they can provide task-level evidence 
 - Autor, D., Dorn, D., Hanson, G. (2013). The China Syndrome: Local Labor Market Effects of Import Competition in the United States. American Economic Review (NBER working-paper version): https://www.nber.org/conf_papers/f56532/f56532.pdf
 - Goos, M., Manning, A. Lousy and Lovely Jobs: the Rising Polarization of Work in Britain: http://www.shturl.cc/fe4834bb363bc192e4ebec65435d94573
 - Chinese review: automation, robot substitution and labor-market polarization (Peking University HSBC Finance Institute): https://hfri.phbs.pku.edu.cn/info/1831/18091.htm
-- Generative AI and the structural分化 of firm labor demand (Shanghai University of Finance and Economics journal): https://qks.sufe.edu.cn/J/CDXB/Article/Details/A0q1Upsb7H-8Z7I-n4ce-FutC-yuaG7oZhZBuh/CN
+- Generative AI and the structural differentiation of firm labor demand (Shanghai University of Finance and Economics journal): https://qks.sufe.edu.cn/J/CDXB/Article/Details/A0q1Upsb7H-8Z7I-n4ce-FutC-yuaG7oZhZBuh/CN
 
 ## Repository Structure
 
